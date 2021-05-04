@@ -1,1 +1,1 @@
-##### _Project by JoJo Huczko, Victoria Jung, Ryan Zhang, Alicia Shin, Nate Matthews_
+##### _**No I in Win** is a project by by JoJo Huczko, Victoria Jung, Nate Matthews, Alicia Shin, and Ryan Zhang_
