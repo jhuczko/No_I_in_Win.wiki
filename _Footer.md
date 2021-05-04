@@ -1,1 +1,1 @@
-_##### Project by JoJo Huczko, Victoria Jung, Ryan Zhang, Alicia Shin, Nate Matthews_
+##### _Project by JoJo Huczko, Victoria Jung, Ryan Zhang, Alicia Shin, Nate Matthews_
