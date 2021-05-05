@@ -7,7 +7,7 @@ This section **starts with our finalized story**. After, we will explain how we 
 
 ***
  
- # No I in Win, finally finalized
+ # Our Final Story
 
 `INSERT THE FINAL STORY HERE`
 
