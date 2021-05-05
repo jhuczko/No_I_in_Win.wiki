@@ -7,7 +7,7 @@
 
 # How did our project get here?
 > [Story Development](https://github.com/jhuczko/No_I_in_Win/wiki/Story-Development)
-> > [Storyboard Iterations] (https://github.com/jhuczko/No_I_in_Win/wiki/Storyboard-Iterations)
+> > [Storyboard Iterations](https://github.com/jhuczko/No_I_in_Win/wiki/Storyboard-Iterations)
 
 > Material Archive
 
