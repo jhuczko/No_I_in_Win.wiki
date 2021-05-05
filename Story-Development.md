@@ -51,3 +51,5 @@ This brings us to our third goal.
 The  trans-athlete identity crisis is the idea that trans-athletes can never validate both their gender and athletic identities. Their identities are always pitted against each other. 
 
 **This means that trans-athletes can never win because there isn't a place for them to win.** 
+
+
