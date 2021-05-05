@@ -346,6 +346,10 @@ Out of the three storyboard options, our group decided to execute Storyboard C. 
 
 We also felt that this storyboard was the best to accommodate the feedback from our professors. Our professors explained how our storyboards needed to be more cognizant of the VR aspect of our project. Even though we now had better storyboards in place, we needed to take into consideration how we can further portray our perspective with sound design, visuals, symbols, etc. We thought that Storyboard C gave us the most room to incorporate these new technological aspects into our project. 
 
+We continued working with Storyboard C. We made wireframes, mockups, and VR prototypes of the different scenes in the storyboard. We also made small alterations to the included scenes as we went along. 
+
+See the mockups section to see how we further technologically developed Hannah's experience at a track meet. 
+
 
 
 
