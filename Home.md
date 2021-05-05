@@ -1,1 +1,1 @@
-<img width="341" alt="Screenshot 2021-05-05 135525" src="https://user-images.githubusercontent.com/79384298/117187140-996bf700-ada9-11eb-8eb4-c8a86feff720.png">
+![No i in win gif](https://user-images.githubusercontent.com/79384298/117193785-46963d80-adb1-11eb-9961-028cccda50f2.gif)
