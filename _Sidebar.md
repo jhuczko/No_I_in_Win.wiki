@@ -10,7 +10,7 @@
 > What are our goals?
 
 # How did our project get here?
-> Story Development
+> [Story Development](https://github.com/jhuczko/No_I_in_Win/wiki/Story-Development)
 
 > Material Archive
 
