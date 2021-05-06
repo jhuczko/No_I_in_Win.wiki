@@ -12,5 +12,5 @@
 # How did we get here?
 > ## Team Statement
 > ## [Teamwork](https://github.com/jhuczko/No_I_in_Win/wiki/Teamwork)
-> ## Who are we? (Team Bios)
+> ## [Who are we? (Team Bios)](https://github.com/jhuczko/No_I_in_Win/wiki/Team-Biographies)
 
