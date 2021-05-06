@@ -1,6 +1,8 @@
 # Meet The Team!
 
-## Jojo Huckzo
+## JoJo Huczko
+![my one good photo of myself, senior portrait small](https://user-images.githubusercontent.com/79384298/117304912-413a0100-ae4c-11eb-9327-fd33d2fc35f9.jpg)
+JoJo is a first year student athlete at Carnegie Mellon University, planning on pursuing a degree in International Relations and Politics. In addition to athletics, she has a background in sound mixing, sound design, and progressive politics. 
 
 ## Victoria Jung
 ![](https://github.com/vickyjung/storyboard-c/blob/main/IMG_7287.JPG)
