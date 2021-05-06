@@ -1,21 +1,16 @@
 # [Welcome](https://github.com/jhuczko/No_I_in_Win/wiki/Welcome)
 
 # Introduction
-> Project Trailer
+> ##Project Trailer
 
 # How did our project get here?
-> [Story Development](https://github.com/jhuczko/No_I_in_Win/wiki/Story-Development)
-
-> > [Storyboard Iterations](https://github.com/jhuczko/No_I_in_Win/wiki/Storyboard-Iterations) 
-
-> > [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups)
-
-> Material Archive
+> ## [Story Development](https://github.com/jhuczko/No_I_in_Win/wiki/Story-Development)
+> > ### [Storyboard Iterations](https://github.com/jhuczko/No_I_in_Win/wiki/Storyboard-Iterations) 
+> > ### [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups)
+> ## Material Archive
 
 # How did we get here?
-> Team Statement
-
-> [Teamwork](https://github.com/jhuczko/No_I_in_Win/wiki/Teamwork)
-
-> Who are we? (Team Bios)
+> ## Team Statement
+> ## [Teamwork](https://github.com/jhuczko/No_I_in_Win/wiki/Teamwork)
+> ## Who are we? (Team Bios)
 
