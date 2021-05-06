@@ -8,8 +8,25 @@ This section **starts with our finalized story**. After, we will explain how we 
 ***
  
  # Our Final Story
+ 
+Our finalized story revolves around Hannah, a transgender athlete. She competes on the women's high school track team. We follow Hannah through her experience at a high school track meet. Most of the scenes are seen through Hannah's perspective. However, not all of the scenes are only in Hannah's perspective. 
 
-`INSERT THE FINAL STORY HERE`
+_The perspective of Josie is a stand-in for a "bystander."_
+
+Some of the scenes are first in the perspective of Josie, Hannah's friend. Then, they are played over again in the perspective of Hannah. We included this mechanic because Josie stands in as a form of bystander. Like our targeted audiences, Josie sees Hannah's experience at the track meet and doesn't realize why it would be demoralizing. This is because a lot of the problems that Hannah faces are not the cause of out right bigotry; they are the cause of people subtly not knowing how to interact with her. Josie, and the audience, watches these interactions without realizing their full effect on Hannah. 
+
+Then, the scenes are played over again in the perspective of Hannah. In these moments, the audience can begin to understand what Josie cannot. We hear Hannah panic as the registration desk misgenders her. We see the mean social media posts directed at Hannah. We try to avoid eye contact with the people staring at us. And most importantly, we, alongside Hannah, believe that she has lost her race before it has even begun. These are things that Josie, and the audience wouldn't normally see. 
+
+There are only a two moments that are in Josie's perspective first. The rest, are entirely in Hannah's perspective.
+
+_The viewers can choose what happens to Hannah._
+
+Additionally, at two points, the viewer can choose what happens to Hannah. These moments allow the audience to interact more with the experience. 
+
+Here is the flow chart of our final story.
+
+![new new flow chart trans athlete vr](https://user-images.githubusercontent.com/79384298/117357244-b1637980-ae82-11eb-9aef-cf97a3818b66.jpg)
+
 
 ***
 
