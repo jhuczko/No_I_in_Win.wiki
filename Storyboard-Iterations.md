@@ -344,11 +344,13 @@ We had to decide which storyboard would be best for our project.
 
 Out of the three storyboard options, our group decided to execute Storyboard C. Overall this particular storyboard was able to examine all prospects of the topic: the internal struggle of a transgender athlete, the external conflicts from different groups, and the positions of support that the athlete receives. The walkthrough from the athletes perspective gives the audience following the main character the best insight on what transgender athletes deal with on a regular basis. Although this was the storyboard that was ultimately decided on, there were aspects from the other storyboard that we chose to include into our main storyboard in order to enhance the VR experience for the audience. The supportive relationship with the main character’s family and friends was the main element we wanted to carry out through all of our storyboards, and with the chosen storyboard, we included this aspect as well to show that there is a position of support.  
 
+Additionally, being in the perspective of a trans-athlete played well with our play-testers. Hence, we wanted to stick with a story that was rooted in the perspective of a trans-athlete.
+
 We also felt that this storyboard was the best to accommodate the feedback from our professors. Our professors explained how our storyboards needed to be more cognizant of the VR aspect of our project. Even though we now had better storyboards in place, we needed to take into consideration how we can further portray our perspective with sound design, visuals, symbols, etc. We thought that Storyboard C gave us the most room to incorporate these new technological aspects into our project. 
 
 We continued working with Storyboard C. We made wireframes, mockups, and VR prototypes of the different scenes in the storyboard. We also made small alterations to the included scenes as we went along. 
 
-See the mockups section to see how we further technologically developed Hannah's experience at a track meet. 
+See the [Mockups] (https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section to see how we further technologically developed Hannah's experience at a track meet. 
 
 
 
