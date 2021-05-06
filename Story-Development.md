@@ -3,7 +3,8 @@
 This section **starts with our finalized story**. After, we will explain how we created that story. We will...
 * describe who our audience is 
 * explain of our goals in relation to audience
-* explain the iterations of our story 
+
+If you want to see the development of just our story, check out out [Story Iterations](https://github.com/jhuczko/No_I_in_Win/wiki/Storyboard-Iterations) section. 
 
 ***
  
@@ -27,7 +28,7 @@ Here is the flow chart of our final story.
 
 ![new new flow chart trans athlete vr](https://user-images.githubusercontent.com/79384298/117357244-b1637980-ae82-11eb-9aef-cf97a3818b66.jpg)
 
-To see how we further developed this story technologically, take a look at our trailer and Project Mockups section.
+To see how we further developed this story technologically, take a look at our trailer and [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section.
 
 
 ***
