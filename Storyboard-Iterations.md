@@ -350,7 +350,7 @@ We also felt that this storyboard was the best to accommodate the feedback from 
 
 We continued working with Storyboard C. We made wireframes, mockups, and VR prototypes of the different scenes in the storyboard. We also made small alterations to the included scenes as we went along. 
 
-See the [Mockups] (https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section to see how we further technologically developed Hannah's experience at a track meet. 
+See the [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section to see how we further technologically developed Hannah's experience at a track meet. 
 
 
 
