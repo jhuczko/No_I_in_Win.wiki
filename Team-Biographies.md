@@ -1,11 +1,11 @@
 # Meet The Team!
 
-## Alicia Shin
-
 ## Jojo Huckzo
+
+## Victoria Jung
 
 ## Nate Matthews
 
-## Ryan Zhang
+## Alicia Shin
 
-## Vicky Jung
+## Ryan Zhang
