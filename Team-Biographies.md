@@ -1,8 +1,8 @@
-# Meet The Team!
+`Meet The Team! These are the faces behind this project.`
 
 ## JoJo Huczko
 ![my one good photo of myself, senior portrait small](https://user-images.githubusercontent.com/79384298/117304912-413a0100-ae4c-11eb-9327-fd33d2fc35f9.jpg)
-JoJo is a first year student athlete at Carnegie Mellon University, planning on pursuing a degree in International Relations and Politics. In addition to athletics, she has a background in sound mixing, sound design, and progressive politics. 
+JoJo is a first year student athlete at Carnegie Mellon University. She is planning on pursuing a degree in International Relations and Politics. In addition to athletics, she has a background in sound mixing, sound design, art, and social justice. JoJo spearheaded the team’s organizational strategies and steered the team’s artistic direction. JoJo was in charge of running meetings and coming up with timelines, but she also designed the team’s logo and engineered VR prototypes alongside her teammates. Additionally, she created the sound design for the VR experience. 
 
 ## Victoria Jung
 ![](https://github.com/vickyjung/storyboard-c/blob/main/IMG_7287.JPG)
