@@ -352,6 +352,8 @@ We continued working with Storyboard C. We made wireframes, mockups, and VR prot
 
 See the [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section to see how we further technologically developed Hannah's experience at a track meet. 
 
+After hearing feedback from professional VR developers, we further tweaked the storyline to have scenes where you were a bystander in the situation. To find our more info about how we incorporated this into our final story, see the [Story Development section](https://github.com/jhuczko/No_I_in_Win/wiki/Story-Development).
+
 
 
 
