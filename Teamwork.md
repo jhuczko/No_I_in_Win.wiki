@@ -10,8 +10,8 @@ _Image from https://www.youthareawesome.com/aesthetic-appreciation-and-discussio
 ![](https://lh3.googleusercontent.com/O5fSEIgBik7wP7B8uu_8ACKqQbvE_UP4vmvEhl42Vx8dKVodbVIJsJ3h9ANLs8vlrt5dgCCLPHDPlbduCE0wRLH7gproXQEr5NQadcmlYlrK1AqQ6ZZPuupcuvMO2TmTCXNGXLix)
 
 The five selected criteria for peer evaluations:
-* work quality
-* meeting attendence
-* ability to meet deadlines
-* communication
-* engagement
+* Work quality
+* Meeting attendance
+* Ability to meet deadlines
+* Communication
+* Engagement
