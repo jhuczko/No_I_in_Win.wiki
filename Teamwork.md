@@ -8,3 +8,10 @@ _Image from https://www.youthareawesome.com/aesthetic-appreciation-and-discussio
 ![](https://lh3.googleusercontent.com/8iBQnzA5XkDUT04RKmfFNNMy44kzLHX4x8TmsEJDkcwtXx-ZbgRQQTvQ00D530V0yack_dO4UN_KVnJ7PpzA90gQZnM66h8o7u9ElGbm-OmGsq3NcSJfBAEGPN-jBuTgaohTt8RN)
 ![](https://lh5.googleusercontent.com/XnGwhs1A6Hb2kHZK7tN2xGlyf_nUTXl7jIvvqrcl-HNL7PmZPGggbnpa9MZIIkR6iDK6Zt9h7QFA48Gza_r8PeiF0lIFqimrUm1SkyrdTpuUHYFGUok692B3JwZmW4z77pa74W2y)
 ![](https://lh3.googleusercontent.com/O5fSEIgBik7wP7B8uu_8ACKqQbvE_UP4vmvEhl42Vx8dKVodbVIJsJ3h9ANLs8vlrt5dgCCLPHDPlbduCE0wRLH7gproXQEr5NQadcmlYlrK1AqQ6ZZPuupcuvMO2TmTCXNGXLix)
+
+The five selected criteria for peer evaluations:
+* work quality
+* meeting attendence
+* ability to meet deadlines
+* communication
+* engagement
