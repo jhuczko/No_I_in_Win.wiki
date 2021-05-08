@@ -15,3 +15,5 @@ Victoria is a first year student in Carnegie Mellon University and is focusing h
 Alicia is a first year student at Carnegie Mellon University, planning on majoring in Psychology. She has further academic interests that include European history and human anatomy. Outside of academics, she spends her time playing the cello and immersing in cultural arts. 
 
 ## Ryan Zhang
+![](https://github.com/ryzhang2/pic/blob/main/IMG-1725.jpg)
+Ryan is a first year student in Carnegie Mellon University who is transferring to the Naval Academy for the class of 2025. He is a passionate in swimming and weightlifting, and in his free time he plays volleyball and hikes. He plans on majoring in engineering and enjoys quality time with his peers outside of his academic pursuits.
