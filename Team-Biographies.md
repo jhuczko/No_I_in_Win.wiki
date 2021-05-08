@@ -12,6 +12,7 @@ Victoria is a first year student in Carnegie Mellon University and is focusing h
 
 ## Alicia Shin
 ![](https://lh3.googleusercontent.com/5N97gkemmKMYYS2MH2syqVovl-oJDJ14bLpLop6HOTGB8EgVlQbqUDN14sXxcP06Xf0sugVDPY6ypIj5myOdxjA9guvV6AaDd-a7Eo6fvYdylKBFxbCvQ7Kd9CF0JAjLDzLfBE9U)
+
 Alicia is a first year student at Carnegie Mellon University, planning on majoring in Psychology. She has further academic interests that include European history and human anatomy. Outside of academics, she spends her time playing the cello and immersing in cultural arts. 
 
 ## Ryan Zhang
