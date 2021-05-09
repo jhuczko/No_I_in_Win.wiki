@@ -13,4 +13,4 @@ What are trans-athletes experiencing every time they step up to compete? What ch
 
 These questions inspired the production of **No I in Win**.
 
-To learn more about the specifics of our storytelling, here's our[YouTube link](https://www.youtube.com/channel/UCKUjnzPBYGUwu2fIeLDICJg/videos) with our storyboard:
+To learn more about the specifics of our storytelling, here's our [YouTube link](https://www.youtube.com/channel/UCKUjnzPBYGUwu2fIeLDICJg/videos) with our storyboard:
