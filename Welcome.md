@@ -12,3 +12,5 @@ The idea of transgender athletes has become increasingly politically relevant. W
 What are trans-athletes experiencing every time they step up to compete? What challenges and triumphs do they face on a daily basis?
 
 These questions inspired the production of **No I in Win**.
+
+To learn more about the specifics of our storytelling, here's our [https://www.youtube.com/channel/UCKUjnzPBYGUwu2fIeLDICJg/videos](YouTube channel) with our storyboard:
