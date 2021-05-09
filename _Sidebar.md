@@ -13,7 +13,7 @@
 >> ### [Feedback Incorporation](https://github.com/jhuczko/No_I_in_Win/wiki/Feedback-Incorporation)
 
 # How did we get here?
-> ## Team Statement
+> ## [Team Statement](https://github.com/jhuczko/No_I_in_Win/wiki/Team-Statement)
 > ## [Teamwork](https://github.com/jhuczko/No_I_in_Win/wiki/Teamwork)
 > ## [Who are we? (Team Bios)](https://github.com/jhuczko/No_I_in_Win/wiki/Team-Biographies)
 
