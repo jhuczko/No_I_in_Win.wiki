@@ -1,6 +1,9 @@
 # Here are all of our scenes in VR and how we developed them
 
 ## Prototype
+## [YouTube Link](https://www.youtube.com/channel/UCKUjnzPBYGUwu2fIeLDICJg/videos)
+
+## [Google Drive](https://drive.google.com/drive/u/1/folders/1ulLgkymFdrkl-5oejDiuvRF2V21C-vKD)
 
 
 ## Wireframe
