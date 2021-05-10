@@ -6,7 +6,7 @@ JoJo is a first year student athlete at Carnegie Mellon University. She is plann
 
 ## Victoria Jung
 ![](https://github.com/vickyjung/storyboard-c/blob/main/IMG_7287.JPG)
-Victoria is a first year student in Carnegie Mellon University and is focusing her studies in Decision Science. For the hopes to pursue a law career, she is a passionate individual who enjoys studies involving criminal justice, psychological analysis, and abnormal decision making. Besides these academic interests, she enjoys spending her time dancing. Being on two collegiate dance teams on campus, she simply enjoys being in the presence of her peers, doing what they all love doing together.
+Victoria is a first year student in Carnegie Mellon University and is focusing her studies in Decision Science. For the hopes to pursue a law career, she is a passionate individual who enjoys studies involving criminal justice and psychological analysis. Besides these academic interests, she enjoys spending her time dancing as she's on two collegiate dance teams on campus. Victoria delegated the team's duties among the members and was in charge of making sure the team was on track. She designed the team's wireframe (birds view), developed the feedback incorporation chart, and created the YouTube channel. She was a significant asset to the team's research and presentation as she worked on the biological/hormonal aspects of a transgender teen female and explained the significance of the perspectives and other choices the team took to optimize the VR experience, respectively.
 
 ## Nate Matthews
 
