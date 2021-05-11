@@ -1,3 +1,5 @@
+Throughout our design process, we received feedback from a variety of sources, including our professors, play-testers, and professional developers. Here we have compiled our feedback from throughout our creative journey so that you can see how our project developed.
+
 # Staging Post 1 Feedback 
 
 ![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.44.50%20AM.png)
