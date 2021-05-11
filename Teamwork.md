@@ -16,6 +16,8 @@ _Image from https://www.youthareawesome.com/aesthetic-appreciation-and-discussio
 
 ![](https://lh6.googleusercontent.com/zRcjkYiS-x5SWrVYMRGftbkiYlN9PFjn4excIR2iTbtKqWSVL4mqGWoYqNKCj-x8kpPmUYXC1CtKlxnEMdWezSYoGOlzFDZjmID5vAnd)
 
+As a creative group we prioritized our work by emphasizing communication. Through collaboration and thorough research, the execution of the work was able t
+
 The five selected criteria for peer evaluations:
 * Work quality
 * Meeting attendance
