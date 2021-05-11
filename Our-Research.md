@@ -27,18 +27,13 @@ Often, the want to identify as a different gender stems from a discomfort with t
 
 ## History of transphobia
 
-Trans military ban
-> Transgender military executive order: Biden lifts ban implemented by Trump - CNNPolitics
-
+Transgender military executive order: Biden lifts ban implemented by Trump - CNNPolitics
 > President Joe Biden repeals an order that banned transgender Americans joining the miitary. There was also unfair discharging of serving transgender Americans. 
 
-Anti-trans bathroom bills
-> Anti-Trans 'Bathroom Bills' Are Based On Lies. Here's The Research To Show It. | HuffPost 
-
+Anti-Trans 'Bathroom Bills' Are Based On Lies. Here's The Research To Show It. | HuffPost 
 > The concerns brought up by people who are against transgender people using bathrooms based on the gender they identify with have been proven wrong through research. For example, the worry that “opportunistic men will take advantage of any expansion of transgender bathroom access by claiming to be transgender and sneaking into women’s bathrooms to commit sex crimes.” This has actually been proven false through a study that concluded that “and what about cases where cisgender men dressed up as women to enter bathrooms or changing rooms and commit crimes? We found a grand total of 13 alleged cases in the U.S since 2004 ― approximately one per year.”
 
-> LGBTQ rights fight reignited 4 years after N.C.'s 'bathroom bill' controversy (nbcnews.com)
-
+LGBTQ rights fight reignited 4 years after N.C.'s 'bathroom bill' controversy (nbcnews.com)
 > March 2016, North Carolina’s bathroom bill “prevented transgender people in the state from using bathrooms that aligned with their gender identity.”The bill was passed into a law but redacted a year later through House Bill 142. Advocates had issues with the new law as it only put the fight on pause for 3 ½ years, bringing the issue back up in 2020. Majority of NC people are in favor of protection laws towards the LGBTQ+ community. While Joe Biden promises a federal level of protection, the people want a local solution.  
 
 # Fallon Fox Case Study
