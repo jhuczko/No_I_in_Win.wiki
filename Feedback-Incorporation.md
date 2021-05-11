@@ -1,8 +1,10 @@
 # Staging Post 1 Feedback 
 
+![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.44.50%20AM.png)
+
 # Staging Post 2 Feedback 
 
-![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.44.50%20AM.png)
+![](https://github.com/vickyjung/storyboard-c/blob/main/Copy%20of%20Staging%20Post%20%233%20JPEG.jpg)
 
 # Staging Post 3 Feedback 
 
