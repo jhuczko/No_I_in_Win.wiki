@@ -1,6 +1,6 @@
 # Learning about the topic
 
-When we were first assigned our project topic, we thought we knew enough about transgender people. But the more we delved into the problem of transgender athletes competing in high school athletics, the more we realized we knew very little. While the external conflict is between transgender people and those who oppose them, there is an internal conflict within the transgender athlete themselves. 
+When we were first assigned our project topic, we thought didn't know very much about transgender athletes. As we delved into the problem of transgender athletes competing in high school athletics, it became clear how truly little we knew. _We learned that while the external conflict is between transgender people and those who oppose them, there is an internal conflict within the transgender athlete, themselves. _
 
 Below is a summary of what we researched that goes beyond the surface of the issue.
 
