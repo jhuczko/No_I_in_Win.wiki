@@ -2,7 +2,7 @@
 
 When we were first assigned our project topic, we thought didn't know very much about transgender athletes. As we delved into the problem of transgender athletes competing in high school athletics, it became clear how truly little we knew. _We learned that while the external conflict is between transgender people and those who oppose them, there is an internal conflict within the transgender athlete, themselves._
 
-Below is a summary of what we researched that goes beyond the surface of the issue.
+We started with basic research into the different cultural issues at play in our topic. We researched issues with race and gender in sports. We also looked into what it means to be transgender. Once we gathered this foundational knowledge, we went on to research more about what trans athletes go through.
 
 ## Background on different races in the same sport:
 
@@ -35,6 +35,8 @@ Anti-Trans 'Bathroom Bills' Are Based On Lies. Here's The Research To Show It. |
 
 LGBTQ rights fight reignited 4 years after N.C.'s 'bathroom bill' controversy (nbcnews.com)
 > March 2016, North Carolina’s bathroom bill “prevented transgender people in the state from using bathrooms that aligned with their gender identity.”The bill was passed into a law but redacted a year later through House Bill 142. Advocates had issues with the new law as it only put the fight on pause for 3 ½ years, bringing the issue back up in 2020. Majority of NC people are in favor of protection laws towards the LGBTQ+ community. While Joe Biden promises a federal level of protection, the people want a local solution.  
+
+`All of the research above was just our preliminary research. After that step, we looked more deeply into the perspective of trans-athletes. We looked at the Fallon Fox case quite a bit. Fallon Fox's story became the inspiration for our project.`
 
 # Fallon Fox Case Study
 
