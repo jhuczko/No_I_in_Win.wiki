@@ -21,4 +21,5 @@ Ryan is a first year student in Carnegie Mellon University who is transferring t
 
 ## Nate Matthews
 ![](https://lh5.googleusercontent.com/QW2mc_4Q9lP3Pi7NOZXTHT4RY0TqncRPuZgTg_cc7tTBV8j-ksCWXttndGeCKLarCia1zEBLw07u29hAq5LINXPpqgHUHAV3KW05XjK235kd4ounzHSRHP7qbEGGf8K77gSTVpg)
+
 Nate is a first year student studying Economics and Statistics at Carnegie Mellon University. He is an avid soccer fan (GGMU), and when he isn’t watching a game, he can be found playing or coaching at his local club. He plays League of Legends, Minecraft, and produces music in his free time. He organized the media aspect of the project, creating both trailers and the YouTube channel.
