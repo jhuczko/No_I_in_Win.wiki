@@ -5,7 +5,7 @@
 Our channel 'No I In Win', is a hub for audiences to experience the VR story without the need of a VR headset. This prototype from scenes 1 to 6 allows for an immersive visual emulating the VR experience.
 
 ## [Google Drive](https://drive.google.com/drive/u/1/folders/1ulLgkymFdrkl-5oejDiuvRF2V21C-vKD)
-Our google drive includes the videos presented in the YouTube channel along with other types of videos as additional media works to represent our prototype in a variety of methods.
+Our google drive includes the videos presented in the YouTube channel along with other types of videos as additional media works to represent our prototype in a variety of methods.  People who are curious about our experience can download individual scenes from our Google Drive.
 
 ## Wireframe
 ### Diagram
