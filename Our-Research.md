@@ -2,7 +2,7 @@
 
 When we were first assigned our project topic, we thought didn't know very much about transgender athletes. As we delved into the problem of transgender athletes competing in high school athletics, it became clear how truly little we knew. _We learned that while the external conflict is between transgender people and those who oppose them, there is an internal conflict within the transgender athlete, themselves._
 
-We started with basic research into the different cultural issues at play in our topic. We researched issues with race and gender in sports. We also looked into what it means to be transgender. Once we gathered this foundational knowledge, we went on to research more about what trans athletes go through.
+`We started with basic research into the different cultural issues at play in our topic. We researched issues with race and gender in sports. We also looked into what it means to be transgender. Once we gathered this foundational knowledge, we went on to research more about what trans athletes go through.`
 
 ## Background on different races in the same sport:
 
