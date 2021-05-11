@@ -2,22 +2,15 @@
 
 _Image from https://www.youthareawesome.com/aesthetic-appreciation-and-discussion-of-arty/corporate/._
 
-![](https://lh5.googleusercontent.com/YWAHCYCA8EB5eBU_KABK8iOCAESBqFSv41_uphbauLGCev-BaOxTdCuRuz8TfkIIFjGdSMo5zndvx4-y4PhStCgJWwt6g02VU-6potfvNNVcWFNrJkp8OcjBB5-t2t1DSLxRWLTP)
+![Staging Post 4 Team Charter_00001](https://user-images.githubusercontent.com/79384298/117837058-1df5c400-b247-11eb-8095-57d94957f3ef.jpg)
+![Staging Post 4 Team Charter_00002](https://user-images.githubusercontent.com/79384298/117837048-1d5d2d80-b247-11eb-8186-6cd6c33430ce.jpg)
+![Staging Post 4 Team Charter_00003](https://user-images.githubusercontent.com/79384298/117837050-1d5d2d80-b247-11eb-9794-74f2deb7c85f.jpg)
+![Staging Post 4 Team Charter_00004](https://user-images.githubusercontent.com/79384298/117837051-1d5d2d80-b247-11eb-878a-974e0e099b24.jpg)
+![Staging Post 4 Team Charter_00005](https://user-images.githubusercontent.com/79384298/117837053-1d5d2d80-b247-11eb-8381-e66f5c3ae6e2.jpg)
+![Staging Post 4 Team Charter_00006](https://user-images.githubusercontent.com/79384298/117837055-1df5c400-b247-11eb-8f9c-d99af52b08d5.jpg)
+![Staging Post 4 Team Charter_00007](https://user-images.githubusercontent.com/79384298/117837056-1df5c400-b247-11eb-9a53-3bf500ed4116.jpg)
 
-![](https://lh3.googleusercontent.com/fp-5ReHUy-wlBgKtKoZumxaBQIhJOXtPPTiMJOnQrxI6UxfYodRNPBTqAuMw611tuQYsob4RMLhK9-TJD80JEUB_VnoMqPV5_kICQV9_)
-
-![](https://lh5.googleusercontent.com/5bihx92l-aZvqhJwv_TdfiUu7Dxb313rJr0foghakvD6N2DbyVqoL0t6fXLstXSnsyu3Jo3EkPDM95WQQaifO8PleDCRStPl4tbL90Lg-9SOD9IVSBIhNJ3lSFmXlgFr6F7mzwx4)
-
-![](https://lh6.googleusercontent.com/IqbGMO8LN3MrAVRVpt8jPAdAUL9k23vM7SdGI1bVx_eQZ9_SFgwz-u3ci1QsmbMfB8SxiFgHvkZM1j2X5_MADBhAXJ4jIu0gqvbXEIR0itBD1vMhjR6Pwhm4ytFnFCzWh2Er3qVJ)
-
-![](https://lh4.googleusercontent.com/eXezaSByTC8fwXeN3bbZxR1WN_Ux6ZlPPJ-j4wqnoPu6K91KLrsCvNZRxotcGfF4q4IYjUxRSB-dCYH8YCPn4kp5pbSgUonJxma-kskFST1uO6id_vXBDj1YE9IV0RvkUt5eam7g)
-
-![](https://lh6.googleusercontent.com/W97rm19yntujwsFV6Ew56-oiInotyj8OrhlRc_ScOzn-SrzjmCeM9ITy8NsC0HXULRrk34WvN4HLAuRYWw9QVM39Oa_SQgGh-AyeyJms)
-
-![](https://lh6.googleusercontent.com/zRcjkYiS-x5SWrVYMRGftbkiYlN9PFjn4excIR2iTbtKqWSVL4mqGWoYqNKCj-x8kpPmUYXC1CtKlxnEMdWezSYoGOlzFDZjmID5vAnd)
-
-As a creative group we prioritized our work by emphasizing communication. Through collaboration and thorough research, the work was properly and orderly executed. When working with stakeholders, we were able to reach out to the CMU athletic coaching staff on how they would handle a situation in which they 
-had a transgender student; we also had the chance to get feedback from experts. 
+As a creative group we prioritized our work by emphasizing communication. Through collaboration and thorough research, the work was properly and orderly executed. When working with stakeholders, we were able to reach out to the CMU athletic coaching staff on how they would handle a situation in which they had a transgender student; we also had the chance to get feedback from experts. 
 
 The five selected criteria for peer evaluations:
 * Work quality
