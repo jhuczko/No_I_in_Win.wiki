@@ -19,5 +19,6 @@ Alicia is a first year student at Carnegie Mellon University, planning on majori
 ![](https://github.com/ryzhang2/pic/blob/main/IMG-1725.jpg)
 Ryan is a first year student in Carnegie Mellon University who is transferring to the Naval Academy for the class of 2025. He is a passionate in swimming and weightlifting, and in his free time he plays volleyball and hikes. He plans on majoring in engineering and enjoys quality time with his peers outside of his academic pursuits.
 
-##Nate Matthews
+## Nate Matthews
 ![](https://lh5.googleusercontent.com/QW2mc_4Q9lP3Pi7NOZXTHT4RY0TqncRPuZgTg_cc7tTBV8j-ksCWXttndGeCKLarCia1zEBLw07u29hAq5LINXPpqgHUHAV3KW05XjK235kd4ounzHSRHP7qbEGGf8K77gSTVpg)
+Nate is a first year student studying Economics and Statistics at Carnegie Mellon University. He is an avid soccer fan (GGMU), and when he isn’t watching a game, he can be found playing or coaching at his local club. He plays League of Legends, Minecraft, and produces music in his free time. He organized the media aspect of the project, creating both trailers and the YouTube channel.
