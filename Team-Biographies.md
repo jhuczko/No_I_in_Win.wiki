@@ -18,3 +18,6 @@ Alicia is a first year student at Carnegie Mellon University, planning on majori
 ## Ryan Zhang
 ![](https://github.com/ryzhang2/pic/blob/main/IMG-1725.jpg)
 Ryan is a first year student in Carnegie Mellon University who is transferring to the Naval Academy for the class of 2025. He is a passionate in swimming and weightlifting, and in his free time he plays volleyball and hikes. He plans on majoring in engineering and enjoys quality time with his peers outside of his academic pursuits.
+
+##Nate Matthews
+![](https://lh5.googleusercontent.com/QW2mc_4Q9lP3Pi7NOZXTHT4RY0TqncRPuZgTg_cc7tTBV8j-ksCWXttndGeCKLarCia1zEBLw07u29hAq5LINXPpqgHUHAV3KW05XjK235kd4ounzHSRHP7qbEGGf8K77gSTVpg)
