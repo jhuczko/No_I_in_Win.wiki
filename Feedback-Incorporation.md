@@ -4,6 +4,6 @@
 
 # Staging Post 3 Feedback 
 
-The last two feedbacks are directed towards developing the [Presentation](https://docs.google.com/presentation/d/1aRakZOTVTUsgJ4iiqLczXfZRqoNVLhOxO8nFiUa2euw/edit#slide=id.gd11e899a44_0_11).
+This feedback incorporation includes a mixture of feedback given from the professor and the professionals present during the last presentation. The last two feedbacks are directed towards developing our [Presentation](https://docs.google.com/presentation/d/1aRakZOTVTUsgJ4iiqLczXfZRqoNVLhOxO8nFiUa2euw/edit#slide=id.gd11e899a44_0_11).
 
 ![](https://github.com/vickyjung/storyboard-c/blob/main/Screen%20Shot%202021-05-11%20at%2011.42.31%20AM.png)
