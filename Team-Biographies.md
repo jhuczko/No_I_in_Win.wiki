@@ -1,6 +1,6 @@
 `Meet The Team! These are the faces behind this project.`
 
-![team bios info graphic](https://user-images.githubusercontent.com/79384298/117745151-f3b8ed80-b1d7-11eb-8c95-0d1d1a531206.jpg)
+![](https://github.com/vickyjung/storyboard-c/blob/main/team%20bio.png)
 
 ### JoJo Huczko
 
