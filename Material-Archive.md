@@ -1,3 +1,3 @@
-`This section is curated to display archived material to reflect on the project.` 
+`This section is curated to display all the (archived) work that has helped develop the project to where it stands today.` 
 
-This section **starts with the Feedback Incorporation**, something that has been helping improve our project ever since Staging Post 1.
+Included in this section, specifically is Our Research, Our Team Charters, and our Feedback Incorporations.
