@@ -26,7 +26,7 @@ Additionally, at two points, the viewer can choose what happens to Hannah. These
 
 Here is the flow chart of our final story.
 
-![new new flow chart trans athlete vr](https://user-images.githubusercontent.com/79384298/117357244-b1637980-ae82-11eb-9aef-cf97a3818b66.jpg)
+![This is thr correct flow chart with the right scene number](https://user-images.githubusercontent.com/79384298/117844149-729c3d80-b24d-11eb-8d1e-0f7f24126724.jpg)
 
 To see how we further developed this story technologically, take a look at our trailer and [Project Mockups](https://github.com/jhuczko/No_I_in_Win/wiki/Project-Mockups) section.
 
