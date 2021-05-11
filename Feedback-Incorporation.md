@@ -2,6 +2,8 @@
 
 # Staging Post 2 Feedback 
 
+![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.44.50%20AM.png)
+
 # Staging Post 3 Feedback 
 
 This feedback incorporation includes a mixture of feedback given from the professor and the professionals present during the last presentation. The last two feedbacks are directed towards developing our [Presentation](https://docs.google.com/presentation/d/1aRakZOTVTUsgJ4iiqLczXfZRqoNVLhOxO8nFiUa2euw/edit#slide=id.gd11e899a44_0_11).
