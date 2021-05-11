@@ -16,7 +16,8 @@ _Image from https://www.youthareawesome.com/aesthetic-appreciation-and-discussio
 
 ![](https://lh6.googleusercontent.com/zRcjkYiS-x5SWrVYMRGftbkiYlN9PFjn4excIR2iTbtKqWSVL4mqGWoYqNKCj-x8kpPmUYXC1CtKlxnEMdWezSYoGOlzFDZjmID5vAnd)
 
-As a creative group we prioritized our work by emphasizing communication. Through collaboration and thorough research, the execution of the work was able t
+As a creative group we prioritized our work by emphasizing communication. Through collaboration and thorough research, the work was properly and orderly executed. When working with stakeholders, we were able to reach out to the CMU athletic coaching staff on how they would handle a situation in which they 
+had a transgender student; we also had the chance to get feedback from experts. 
 
 The five selected criteria for peer evaluations:
 * Work quality
