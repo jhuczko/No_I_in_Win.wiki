@@ -12,6 +12,8 @@ Victoria is a first year student in Carnegie Mellon University and is focusing h
 
 ### Nate Matthews
 
+Nate is a first year student studying Economics and Statistics at Carnegie Mellon University. He is an avid soccer fan (GGMU), and when he isn’t watching a game, he can be found playing or coaching at his local club. He plays League of Legends, Minecraft, and produces music in his free time. He organized the media aspect of the project, creating both trailers and the YouTube channel.
+
 ### Alicia Shin
 
 Alicia is a first year student at Carnegie Mellon University, planning on majoring in Psychology. She has further academic interests that include European history and human anatomy. Outside of academics, she spends her time playing the cello and immersing in cultural arts. Alicia focused on researching on background information and the root of the cultural conflict as well as taking part in the formation of the competitive audit. 
@@ -19,7 +21,3 @@ Alicia is a first year student at Carnegie Mellon University, planning on majori
 ### Ryan Zhang
 
 Ryan is a first year student in Carnegie Mellon University who is transferring to the Naval Academy for the class of 2025. He is a passionate in swimming and weightlifting, and in his free time he plays volleyball and hikes. He plans on majoring in engineering and enjoys quality time with his peers outside of his academic pursuits. For this project Ryan worked on research, sound design, plot tree, and prototyping in sketch 360.
-
-## Nate Matthews
-
-Nate is a first year student studying Economics and Statistics at Carnegie Mellon University. He is an avid soccer fan (GGMU), and when he isn’t watching a game, he can be found playing or coaching at his local club. He plays League of Legends, Minecraft, and produces music in his free time. He organized the media aspect of the project, creating both trailers and the YouTube channel.
