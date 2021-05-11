@@ -13,7 +13,7 @@ Citation: https://theconversation.com/dangerous-stereotypes-stalk-black-college-
 
 ## Background on perceived weakness in femininity
 
-There are biological differences between males and females. In general, men have greater muscle mass, are taller, are faster, and are stronger. Part of this is due to the opportunities that boys have from a young age to participate in sports, while their female counterparts are often pushed into sports that emphasize grace, flexibility and balance. However, there are biological differences, which are exemplified during puberty. After puberberty, males generally have a biological “leg up” on their athletic female competition.
+There are biological differences between males and females. In general, men have greater muscle mass, are taller, are faster, and are stronger. Part of this is due to the opportunities that boys have from a young age to participate in sports, while their female counterparts are often pushed into sports that emphasize grace, flexibility and balance. However, there are biological differences, which are exemplified during puberty. After puberty, males generally have a biological “leg up” on their athletic female competition.
 These biological differences contribute to the stereotype that girls are weak, fragile, and unable to protect themselves. In the context of sports, this means that girls are often gate kept from participating in certain sports. 
 
 ## Background on trans awareness
